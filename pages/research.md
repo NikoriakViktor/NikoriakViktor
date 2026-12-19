@@ -1,6 +1,6 @@
 <img src="../assets/page-research.svg" alt="Research — floods, terrain and satellite data in the Ukrainian Carpathians" width="100%">
 
-[← Back to profile](../README.md) · [Engineering](./engineering.md) · [Teaching](./teaching.md)
+[← Back to profile](../README.md) · [Engineering](./engineering.md) · [Books](./books.md)
 
 I study how accurately floods can be mapped and modelled in mountain catchments where ground data is scarce. Satellite LiDAR and radar fill the gaps. Most of my work is in the Ukrainian Carpathians and Bukovyna, as part of my PhD at the Ukrainian Hydrometeorological Institute. The research is supported by the **German Federal Environmental Foundation (DBU)**, with the **Bavarian Environment Agency (LfU)** as project partner.
 

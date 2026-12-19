@@ -257,8 +257,10 @@ def card(item: dict) -> str:
 
 
 def strip(item: dict) -> str:
-    """Full-width, low card for secondary work (teaching)."""
+    """Full-width, low card for secondary work (the open books)."""
     w, h = 1200, 130
+    check_fits(item["title"], 36, 380, weight=700)
+    check_fits(item["line"] + "      " + item["cta"], 21, 720)
     motif = relief_paths(corner_relief(5.0, w, h, 1160))
     body = "\n".join([
         frame(w, h, C["panel"], motif),
@@ -301,7 +303,7 @@ def main() -> None:
         write(f"philosophy-{step['word'].lower()}.svg", philosophy_tile(step, i == len(steps) - 1))
     for item in profile["cards"]:
         write(f"card-{item['id']}.svg", card(item))
-    write("card-teaching.svg", strip(profile["teaching"]))
+    write("card-books.svg", strip(profile["books"]))
     for page in profile.get("pages", []):
         write(f"page-{page['id']}.svg", page_header(page))
 
