@@ -1,6 +1,6 @@
 <img src="../assets/page-engineering.svg" alt="Engineering — systems I design, build and run, from data model to deployment" width="100%">
 
-[← Back to profile](../README.md) · [Research](./research.md) · [Teaching](./teaching.md)
+[← Back to profile](../README.md) · [Research](./research.md) · [Books](./books.md)
 
 **On this page:** [GeoHydroAI](#01--geohydroai--geospatial-platform) · [Model Runtime](#02--model-runtime--ai-infrastructure) · [GeoHydroAI Knowledge](#03--geohydroai-knowledge--scientific-ai)
 

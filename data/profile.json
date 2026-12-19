@@ -83,12 +83,6 @@
     }
   ],
   "hero_cta": "About me →",
-  "teaching": {
-    "kicker": "TEACHING & MENTORING",
-    "title": "Beetroot Academy",
-    "line": "Python education · algorithms · Git · code review",
-    "cta": "Course materials →"
-  },
   "pages": [
     {
       "id": "engineering",
@@ -103,10 +97,16 @@
       "subtitle": "Floods, terrain and satellite data in the Ukrainian Carpathians."
     },
     {
-      "id": "teaching",
-      "kicker": "VIKTOR NIKORIAK · TEACHING",
-      "title": "Teaching & Mentoring",
-      "subtitle": "Python foundations through practice, review and real projects."
+      "id": "books",
+      "kicker": "VIKTOR NIKORIAK · BOOKS",
+      "title": "Open Books",
+      "subtitle": "From the first line of Python to tested, deployed APIs. Free to read."
     }
-  ]
+  ],
+  "books": {
+    "kicker": "OPEN BOOKS · NIKORIAK.DEV",
+    "title": "Open books",
+    "line": "Python · Django · FastAPI · Data Science, in Ukrainian",
+    "cta": "Read free →"
+  }
 }
